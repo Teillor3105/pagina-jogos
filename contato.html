@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>GameStore — Contato</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ── HEADER ── -->
+  <header>
+    <a class="lego-logo" href="index.html">LEGO</a>
+
+    <div class="search-bar">
+      <svg width="14" height="14" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5">
+        <circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35"/>
+      </svg>
+      <input type="text" placeholder="Buscar jogos..." />
+    </div>
+
+    <nav>
+      <a href="index.html">Início</a>
+      <a href="#">Loja</a>
+      <a href="contato.html" class="active">Contato</a>
+    </nav>
+
+    <div class="user-avatar">👤</div>
+  </header>
+
+  <!-- ── CONTATO ── -->
+  <main class="contact-wrapper">
+
+    <!-- Formulário -->
+    <div class="contact-form-card">
+      <h2>Enviar mensagem</h2>
+
+      <div class="form-row">
+        <div class="form-group">
+          <label for="nome">Nome</label>
+          <input id="nome" type="text" placeholder="Seu nome" />
+        </div>
+        <div class="form-group">
+          <label for="email">E-mail</label>
+          <input id="email" type="email" placeholder="voce@email.com" />
+        </div>
+      </div>
+
+      <div class="form-group">
+        <label for="assunto">Assunto</label>
+        <select id="assunto">
+          <option value="">Selecione um assunto...</option>
+          <option>Problema com ativação</option>
+          <option>Reembolso</option>
+          <option>Suporte técnico</option>
+          <option>Pagamento</option>
+          <option>Outro</option>
+        </select>
+      </div>
+
+      <p class="platform-label">Plataforma</p>
+      <div class="platform-group">
+        <button class="platform-btn" onclick="togglePlatform(this)">PC</button>
+        <button class="platform-btn" onclick="togglePlatform(this)">PlayStation</button>
+        <button class="platform-btn" onclick="togglePlatform(this)">Xbox</button>
+        <button class="platform-btn" onclick="togglePlatform(this)">Nintendo Switch</button>
+        <button class="platform-btn" onclick="togglePlatform(this)">Mobile</button>
+      </div>
+
+      <div class="form-group">
+        <label for="mensagem">Mensagem</label>
+        <textarea id="mensagem" placeholder="Descreva sua dúvida ou problema com o máximo de detalhes possível..."></textarea>
+      </div>
+
+      <button class="submit-btn" onclick="enviarMensagem()">Enviar mensagem →</button>
+    </div>
+
+    <!-- Sidebar -->
+    <aside class="contact-sidebar">
+
+      <div class="sidebar-card">
+        <h3>Canais de atendimento</h3>
+        <div class="channel-item">
+          <div class="channel-icon email">✉️</div>
+          <div class="channel-info">
+            <p>E-mail</p>
+            <span>suporte@gamestore.com.br</span>
+          </div>
+        </div>
+        <div class="channel-item">
+          <div class="channel-icon chat">💬</div>
+          <div class="channel-info">
+            <p>Chat ao vivo</p>
+            <span>Disponível no rodapé do site</span>
+          </div>
+        </div>
+        <div class="channel-item">
+          <div class="channel-icon whatsapp">📱</div>
+          <div class="channel-info">
+            <p>WhatsApp</p>
+            <span>+55 (51) 9 9999-0000</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="sidebar-card">
+        <h3>Status do suporte</h3>
+        <div class="status-online">
+          <span class="status-dot"></span> Equipe online agora
+        </div>
+        <div class="status-hours">Seg–Sex · 09h às 22h · Sáb 10h–18h</div>
+        <div class="status-response">
+          Tempo médio de resposta por e-mail: <strong>~4 horas</strong><br>
+          Fora do horário, respondemos na próxima abertura.
+        </div>
+      </div>
+
+      <div class="sidebar-card">
+        <h3>Perguntas frequentes</h3>
+        <a href="#" class="faq-link">Como ativar meu jogo? →</a>
+        <a href="#" class="faq-link">Política de reembolso →</a>
+        <a href="#" class="faq-link">Formas de pagamento →</a>
+        <a href="#" class="faq-link">Compatibilidade de jogos →</a>
+      </div>
+
+    </aside>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

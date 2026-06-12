@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>GameStore — Início</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ── HEADER ── -->
+  <header>
+    <a class="lego-logo" href="index.html">LEGO</a>
+
+    <div class="search-bar">
+      <svg width="14" height="14" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5">
+        <circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35"/>
+      </svg>
+      <input type="text" placeholder="Buscar jogos..." />
+    </div>
+
+    <nav>
+      <a href="index.html" class="active">Início</a>
+      <a href="#">Loja</a>
+      <a href="contato.html">Contato</a>
+    </nav>
+
+    <div class="user-avatar">👤</div>
+  </header>
+
+  <!-- ── HERO SLIDESHOW ── -->
+  <section class="hero-slider">
+    <div class="slides">
+      <div class="slide active">
+        <img src="img/hero-riskofrain.png" alt="Risk of Rain 2" />
+      </div>
+      <div class="slide">
+        <img src="img/card-marvel.png" alt="Marvel Rivals" />
+      </div>
+      <div class="slide">
+        <img src="img/among.png" alt="Resident Evil 4" />
+      </div>
+      <div class="slide">
+        <img src="img/fort.jpg" alt="Far Far West" />
+      </div>
+    </div>
+
+    <!-- Dots -->
+    <div class="slider-dots">
+      <span class="dot active" onclick="goToSlide(0)"></span>
+      <span class="dot" onclick="goToSlide(1)"></span>
+      <span class="dot" onclick="goToSlide(2)"></span>
+      <span class="dot" onclick="goToSlide(3)"></span>
+    </div>
+
+    <!-- Arrows -->
+    <button class="slider-arrow left" onclick="changeSlide(-1)">&#8592;</button>
+    <button class="slider-arrow right" onclick="changeSlide(1)">&#8594;</button>
+  </section>
+
+  <!-- ── GAMES STRIP ── -->
+  <section class="games-strip">
+    <div class="games-row">
+      <div class="game-card">
+        <img src="img/card-marvel.png" alt="Marvel Rivals" />
+      </div>
+      <div class="game-card">
+        <img src="img/card-farwest.png" alt="Far Far West" />
+      </div>
+      <div class="game-card">
+        <img src="img/card-resident.png" alt="Resident Evil 4" />
+      </div>
+    </div>
+    <button class="arrow-btn">&#8594;</button>
+  </section>
+
+  <!-- ── FOOTER ── -->
+  <footer class="footer-strip">
+    <a class="lego-logo" href="index.html">LEGO</a>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
